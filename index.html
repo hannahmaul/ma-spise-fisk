@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple guide to seafood, fishing rules and more sustainable choices in Denmark.">
+  <title>Can You Eat This Animal?</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Can You Eat This Animal?</a>
+    <span class="top_note">A guide to seafood and sustainability</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">SEAFOOD IN DENMARK</p>
+      <h1>What should go<br><span>on your plate?</span></h1>
+      <p class="intro_text">Being allowed to eat a fish does not always mean it is a sustainable choice. Explore the animals below and learn what to consider before you buy.</p>
+    </section>
+    <section class="legend" aria-label="Guide to the ratings">
+      <div><span class="dot avoid"></span><strong>Avoid</strong><small>A choice we advise against</small></div>
+      <div><span class="dot check"></span><strong>Check first</strong><small>It depends on the stock and fishing method</small></div>
+      <div><span class="dot better"></span><strong>Better choice</strong><small>Can be a better option, depending on origin</small></div>
+    </section>
+    <section class="catalogue">
+      <div class="section_heading">
+        <div><p class="eyebrow">FIND YOUR SEAFOOD</p><h2>Choose an animal</h2></div>
+        <label class="search_wrap"><span class="visually_hidden">Search for an animal</span><input id="search" type="search" placeholder="Search..."></label>
+      </div>
+      <div class="filters" aria-label="Filter animals">
+        <button class="filter active" data_filter="all">All</button>
+        <button class="filter" data_filter="avoid">Avoid</button>
+        <button class="filter" data_filter="check">Check first</button>
+        <button class="filter" data_filter="better">Better choice</button>
+      </div>
+      <div id="fish_grid" class="fish_grid" aria-live="polite"></div>
+    </section>
+    <section class="detail hidden" id="detail" aria-live="polite">
+      <button class="close_detail" id="close_detail" aria-label="Close">×</button>
+      <div id="detail_content"></div>
+    </section>
+    <section class="about" id="about_content">
+      <p class="eyebrow">REMEMBER</p>
+      <h2>Legal does not always mean sustainable</h2>
+      <p>A seafood product may be legal to buy and eat even when a population is under pressure. This guide therefore considers the animal's population, its origin and how it was caught or farmed.</p>
+    </section>
+  </main>
+  <footer>
+    <p>A student project about sustainability, fishing and consumer choices.</p>
+    <p class="footer_note">This guide is introductory, not legal advice. Rules and stock assessments can change. Always check current official guidance and the product's origin.</p>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
